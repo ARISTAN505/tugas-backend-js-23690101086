@@ -4,7 +4,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const mainContent = document.querySelector("main");
     const aside = document.querySelector("aside");
 
-    title.textContent = "Ayu Safitri🤗🤗🤗";
+    title.textContent = "Aristan";
     title.addEventListener("click", () => {
         nav.classList.toggle("show-nav");
     });
@@ -62,9 +62,9 @@ greetBtn.addEventListener("click", function () {
     const nama = prompt("Masukkan nama Anda:");
 
     if (nama) {
-        greetingText.innerText = `Halo, ${nama}! Selamat datang di portofolio saya 🥰`;
+        greetingText.innerText = `Halo, ${nama}! Selamat datang di portofolio saya `;
     } else {
-        greetingText.innerText = "Halo! Senang Anda berkunjung 🫡🫡";
+        greetingText.innerText = "Halo! Senang Anda berkunjung ";
     }
 });
 
@@ -72,5 +72,5 @@ greetBtn.addEventListener("click", function () {
      
      Yang lumayan sulit saya pahami yaitu pada saat ingin menambahkan dan mengaktifkan tombol sapaan "sapa saya" dan "ubah warna" di bagian ini saya sedikit mengalami kendala
 
-     Perasaan saya setelah menyelesaikan tgs ini of course saya happy 🤗🤗🤗😁
+     Perasaan saya setelah menyelesaikan tgs ini of course saya happy 
      ;*/
